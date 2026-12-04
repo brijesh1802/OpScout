@@ -1,8 +1,8 @@
 export const CLUSTER_VERSIONS = [
-  ...Array.from({ length: 12 }, (_, index) => `4.${12 + index}`),
-  "5.0",
-  "5.1",
   "5.2",
+  "5.1",
+  "5.0",
+  ...Array.from({ length: 12 }, (_, index) => `4.${23 - index}`),
 ];
 
 export function normalizeClusterVersion(value) {
